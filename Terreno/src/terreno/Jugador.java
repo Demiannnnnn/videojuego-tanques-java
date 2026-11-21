@@ -3,7 +3,6 @@ package terreno;
 import java.util.ArrayList;
 import java.util.Random;
 import javafx.scene.canvas.GraphicsContext;
-import javafx.scene.text.Text;
 
 
 
@@ -33,7 +32,6 @@ public class  Jugador {
     int random;
     String tipo;//si es jugador o bot
     public ArrayList <Integer> carrito=new ArrayList<>();//carrito que guarda todas las compras hechas en una tienda
-    public ArrayList <Text> datosClasificacion=new ArrayList<>();//datos registrados en la ronda
     public boolean eliminado = false;//si esta muerto el jugador
 
     public int getVida() {

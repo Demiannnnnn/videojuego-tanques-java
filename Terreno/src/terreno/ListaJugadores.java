@@ -1,4 +1,4 @@
-    package terreno;
+package terreno;
 
     import java.util.ArrayList;
     import java.util.Collections;

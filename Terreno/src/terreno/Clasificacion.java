@@ -19,7 +19,6 @@ public class Clasificacion {
     private ImageView tabla = new ImageView(imagenTabla);//view de fondo
     private Button finalizar= new Button("CONTINUAR");//boton para salir de clasificacion
     private ArrayList <HBox> hboxJugadores=new ArrayList<>();//cajas de los jugadores que contienen sus estadisticas 
-    private ArrayList<Integer> listAsesinatos=new ArrayList<>();//lista que guarda los asesinatos de cada jugador
     
     private Image tanque=null;//tanque ganador
     private Image titulo=new Image(getClass().getResourceAsStream("./img/ganador.gif"));//titulo de ganador ronda
