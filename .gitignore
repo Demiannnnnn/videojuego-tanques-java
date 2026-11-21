@@ -1,1 +1,60 @@
-/Terreno/dist/
+# Compiled Java class files
+*.class
+
+# Package and archive files
+*.jar
+*.war
+*.ear
+*.nar
+*.zip
+*.tar.gz
+*.rar
+
+# JVM crash logs and execution logs
+*.log
+hs_err_pid*
+replay_pid*
+
+# Build and distribution directories
+build/
+dist/
+target/
+out/
+Terreno/build/
+Terreno/dist/
+Terreno/out/
+nbbuild/
+
+# NetBeans private and generated configs
+**/nbproject/private/
+Terreno/nbproject/private/
+nblibraries.properties
+
+# IntelliJ IDEA
+.idea/
+Terreno/.idea/
+*.iml
+*.iws
+*.ipr
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# Local libraries directory
+Terreno/lib/
+
+# Operating system files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
