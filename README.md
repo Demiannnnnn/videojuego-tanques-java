@@ -71,14 +71,30 @@ videojuego-tanques-java/
 4. Ejecutar el proyecto (`F6` o botón *Run*). La clase principal es `terreno.PantallaInicial`.
 
 ### Vía Línea de comandos (con JavaFX instalado)
-```bash
-# Compilación
-javac --module-path /ruta/a/javafx-sdk/lib --add-modules javafx.controls,javafx.fxml,javafx.media -d bin Terreno/src/terreno/*.java
+> **Nota de directorio:** La compilación y ejecución deben realizarse ingresando previamente al subdirectorio `Terreno/` para que la aplicación resuelva correctamente las rutas relativas del sistema de audio (`src/terreno/music/`). No es necesario copiar los archivos de audio al directorio binario, únicamente los recursos gráficos (`img/`).
 
-# Copia de recursos al directorio binario
-cp -r Terreno/src/terreno/img bin/terreno/
-cp -r Terreno/src/terreno/music bin/terreno/
+```bash
+# Ingresar al directorio del proyecto
+cd Terreno
+
+# Compilación de fuentes Java hacia directorio bin/
+javac --module-path /ruta/a/javafx-sdk/lib --add-modules javafx.controls,javafx.fxml,javafx.media -d bin src/terreno/*.java
+
+# Copia de recursos gráficos al directorio binario
+cp -r src/terreno/img bin/terreno/
 
 # Ejecución
 java --module-path /ruta/a/javafx-sdk/lib --add-modules javafx.controls,javafx.fxml,javafx.media -cp bin terreno.PantallaInicial
+```
+
+### Vía Apache Ant
+Para compilar y ejecutar desde terminal fuera de NetBeans:
+```bash
+cd Terreno
+
+# Empaquetar JAR indicando la ruta del SDK de JavaFX
+ant -Dlibs.JavaFX.classpath=/ruta/a/javafx-sdk/lib jar
+
+# Ejecutar el proyecto (requiere configurar la ruta al SDK en run.jvmargs dentro de nbproject/project.properties)
+ant run
 ```
