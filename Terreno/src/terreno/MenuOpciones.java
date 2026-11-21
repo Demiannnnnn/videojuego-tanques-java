@@ -257,7 +257,7 @@ public class MenuOpciones {
             flecha_derecha3.setDisable(false);
             Musica.sonido_click();//sonido
             //se defina la opcion en globales por el cambio de la flecha
-            Globales.jugadores_def=cambiarOpcion(-1,jugadores,opcion_jugadores,Globales.jugadores_def,3);;
+            Globales.jugadores_def=cambiarOpcion(-1,jugadores,opcion_jugadores,Globales.jugadores_def,3);
             if(Globales.jugadores_def<Globales.cantidad_def){
                 Globales.cantidad_def=cambiarOpcion(-1,cantidad,opcion_cantidad,Globales.cantidad_def,4);
             }
@@ -301,9 +301,6 @@ public class MenuOpciones {
             flecha_derecha4.setDisable(false);
             if(opcionActualCantidad==0){
                 flecha_izquierda4.setDisable(true);   
-            }
-            if(opcionActualCantidad==0){
-                flecha_izquierda4.setDisable(true);
             }
         });
                     

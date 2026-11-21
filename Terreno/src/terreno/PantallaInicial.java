@@ -40,11 +40,9 @@ public class PantallaInicial extends Application {
         Globales.escena=new Scene(panel,Globales.alto_resolucion,Globales.ancho_resolucion); 
         Globales.stage=primaryStage;
        
-        //Globales.stage.setResizable(false);
         Globales.stage.getIcons().add(icono); 
         Globales.cambiarResolucion(Globales.alto_resolucion, Globales.ancho_resolucion);
         
-        //Globales.stage.initStyle(StageStyle.UNDECORATED); usada para bloquear el movimiento con el cursor de la ventana        
         //fondo   
         marco.setFill(Color.rgb(148, 161, 147, 1.0));
         

@@ -2,11 +2,7 @@ package terreno;
 
 import javafx.scene.canvas.GraphicsContext;
 import javafx.scene.image.Image;
-import javafx.scene.paint.Color;// import usado para dibujar hitbox con el fin de visualizarla
-
-
 public class Tank{
-    Globales c=new Globales();
     public int posicionX; //posicion X del tanque en el canvas
     int largo_imagen=0; //largo de la imagen del tanque
     int ancho_imagen=0; //ancho de la imagen del tanque

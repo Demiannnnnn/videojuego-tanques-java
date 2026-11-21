@@ -43,33 +43,6 @@ public class Tienda  {
     private ChangeListener<Number> widthListener;
     private ChangeListener<Number> heightListener;
     
-    //TANQUE 1
-    Image tanque1 = new Image(getClass().getResourceAsStream("./img/tanque1.png"));
-    ImageView imagentanque1 = new ImageView(tanque1);
-
-    //TANQUE 2
-    Image tanque2 = new Image(getClass().getResourceAsStream("./img/tanque2.png"));
-    ImageView imagentanque2 = new ImageView(tanque2);
-    
-    //TANQUE 3
-    Image tanque3 = new Image(getClass().getResourceAsStream("./img/tanque3.png"));
-    ImageView imagentanque3 = new ImageView(tanque3);
-        
-    //TANQUE 4
-    Image tanque4 = new Image(getClass().getResourceAsStream("./img/tanque4.png"));
-    ImageView imagentanque4 = new ImageView(tanque4);
-    
-    //TANQUE 5
-    Image tanque5 = new Image(getClass().getResourceAsStream("./img/tanque5.png"));
-    ImageView imagentanque5 = new ImageView(tanque5);
-        
-    //TANQUE 6
-    Image tanque6 = new Image(getClass().getResourceAsStream("./img/tanque6.png"));
-    ImageView imagentanque6 = new ImageView(tanque6);
-       
-    //LISTA TANQUES
-    ImageView[] imagenes={imagentanque1,imagentanque2,imagentanque3,imagentanque4,imagentanque5,imagentanque6};
-    
     public Tienda() {       
     }
     

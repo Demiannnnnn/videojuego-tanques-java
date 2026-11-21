@@ -34,8 +34,10 @@ public class Globales {
     //Metodo para congelar ejecucion al impacto de una bala
     public static void congelar(int segundos){
         try{
-            Thread.sleep(1000*segundos); 
-        }catch (InterruptedException e) {}
+            Thread.sleep(1000L * segundos); 
+        }catch (InterruptedException e) {
+            Thread.currentThread().interrupt();
+        }
     }  
 }
 
